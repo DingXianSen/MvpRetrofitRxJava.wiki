@@ -1,3 +1,6 @@
+* 
+***
+丁先森 博客园
 Android项目基础搭建Mvp+RxJava+Retrofit
 项目包含屏幕适配类库，可以直接引入使用
 app引入类库然后在项目AndroidManifest.xml中application标签下添加对应的配置即可
